@@ -1,13 +1,14 @@
 import { useEffect } from 'react';
+import { useLocation } from 'react-router-dom';
 
 export function useScrollReveal() {
+  const location = useLocation();
+
   useEffect(() => {
     const observerCallback = (entries, observer) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
           entry.target.classList.add('active');
-          // Optional: stop observing once revealed
-          // observer.unobserve(entry.target);
         }
       });
     };
@@ -15,7 +16,7 @@ export function useScrollReveal() {
     const observerOptions = {
       root: null,
       rootMargin: '0px',
-      threshold: 0.15 // Trigger when 15% of the element is visible
+      threshold: 0.15
     };
 
     const observer = new IntersectionObserver(observerCallback, observerOptions);
@@ -23,8 +24,11 @@ export function useScrollReveal() {
     const elements = document.querySelectorAll('.reveal');
     elements.forEach((el) => observer.observe(el));
 
+    // Also scroll to top on route change
+    window.scrollTo(0, 0);
+
     return () => {
       elements.forEach((el) => observer.unobserve(el));
     };
-  }, []);
+  }, [location.pathname]);
 }

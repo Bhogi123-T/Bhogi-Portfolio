@@ -1,6 +1,7 @@
-import { Mail, FileText } from 'lucide-react';
 import React, { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 import Magnetic from './Magnetic';
+import ScrambleText from './ScrambleText';
 
 const GithubIcon = ({ size = 20 }) => (
   <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -37,13 +38,15 @@ const Hero = () => {
           CSE (AI) FINAL-YEAR • SIST CHENNAI
         </div>
 
-        <h1 className="font-water text-gradient" style={{ 
-          fontSize: 'clamp(3.5rem, 8vw, 6rem)',
-          fontWeight: 400,
+        <h1 className="font-cinzel" style={{ 
+          fontSize: 'clamp(3rem, 7vw, 5.5rem)',
+          fontWeight: 700,
           lineHeight: 1.2,
-          letterSpacing: '1px'
+          letterSpacing: '2px',
+          color: '#ffffff',
+          textShadow: '0 4px 20px rgba(255,255,255,0.15)'
         }}>
-          Bhogeswara Rao T.
+          <ScrambleText text="Bhogeswara Rao T." delay={300} speed={40} />
         </h1>
 
         <div className="font-mono" style={{ fontSize: '1.2rem', color: 'var(--text-muted)' }}>
@@ -58,19 +61,19 @@ const Hero = () => {
           marginBottom: '16px',
           lineHeight: 1.7
         }}>
-          Building on the application layer of AI — RAG pipelines, LLM orchestration, and full-stack products. Based in Chennai, targeting AI Engineering roles.
+          Building on the application layer of AI — RAG pipelines, LLM orchestration, and website development. Based in Chennai, targeting AI Engineering roles.
         </p>
 
         <div style={{ display: 'flex', gap: '16px', flexWrap: 'wrap', justifyContent: 'center' }}>
           <Magnetic strength={0.3}>
-            <a href="#projects" className="btn-primary" style={{ padding: '16px 32px', fontSize: '1rem', display: 'inline-block' }}>
+            <Link to="/projects" className="btn-primary" style={{ padding: '16px 32px', fontSize: '1rem', display: 'inline-block' }}>
               EXPLORE WORK
-            </a>
+            </Link>
           </Magnetic>
           <Magnetic strength={0.3}>
-            <a href="#contact" className="btn-secondary" style={{ padding: '16px 32px', fontSize: '1rem', display: 'inline-block' }}>
+            <Link to="/contact" className="btn-secondary" style={{ padding: '16px 32px', fontSize: '1rem', display: 'inline-block' }}>
               CONTACT ME
-            </a>
+            </Link>
           </Magnetic>
         </div>
 
@@ -82,7 +85,7 @@ const Hero = () => {
             <LinkedinIcon />
           </a>
           <a href="mailto:bhogeswararaothirumalasetti@gmail.com" className="btn-icon">
-            <Mail size={20} />
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
           </a>
         </div>
       </div>

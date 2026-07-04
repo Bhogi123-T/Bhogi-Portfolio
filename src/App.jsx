@@ -1,14 +1,13 @@
 import React, { useEffect } from 'react'
+import { Routes, Route } from 'react-router-dom'
 import Preloader from './components/Preloader'
 import CanvasBackground from './components/CanvasBackground'
 import CustomCursor from './components/CustomCursor'
-import InfiniteMarquee from './components/InfiniteMarquee'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import About from './components/About'
 import Skills from './components/Skills'
 import Projects from './components/Projects'
-import Certifications from './components/Certifications'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 import { useScrollReveal } from './hooks/useScrollReveal'
@@ -40,23 +39,17 @@ function App() {
       <CanvasBackground />
       <Navbar />
       <main>
-        <Hero />
-        <InfiniteMarquee />
-        <div className="reveal">
-          <About />
-        </div>
-        <div className="reveal">
-          <Skills />
-        </div>
-        <div className="reveal">
-          <Projects />
-        </div>
-        <div className="reveal">
-          <Certifications />
-        </div>
-        <div className="reveal">
-          <Contact />
-        </div>
+        <Routes>
+          <Route path="/" element={
+            <>
+              <Hero />
+            </>
+          } />
+          <Route path="/about" element={<div className="reveal"><About /></div>} />
+          <Route path="/skills" element={<div className="reveal"><Skills /></div>} />
+          <Route path="/projects" element={<div className="reveal"><Projects /></div>} />
+          <Route path="/contact" element={<div className="reveal"><Contact /></div>} />
+        </Routes>
       </main>
       <Footer />
     </div>

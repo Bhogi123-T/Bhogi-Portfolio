@@ -21,6 +21,7 @@ const Contact = () => {
     email: '',
     extra: ''
   });
+  const [isDropdownOpen, setIsDropdownOpen] = useState(false);
 
   const handleChange = (e) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
@@ -54,18 +55,34 @@ const Contact = () => {
 
             <form style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
               
-              <select 
-                name="topic" 
-                value={formData.topic} 
-                onChange={handleChange}
-                style={{ width: '100%', padding: '16px', background: 'rgba(0,0,0,0.3)', border: '1px solid var(--glass-border)', borderRadius: '8px', color: 'var(--text-main)', outline: 'none', appearance: 'none', fontFamily: 'inherit', fontSize: '0.95rem' }}
-              >
-                <option value="" disabled>What brings us together? *</option>
-                <option value="Hiring / Recruitment">Hiring / Recruitment</option>
-                <option value="Freelance Project">Freelance Project</option>
-                <option value="Open Source Collaboration">Open Source Collaboration</option>
-                <option value="Just saying hi">Just saying hi</option>
-              </select>
+              <div style={{ position: 'relative' }}>
+                <div 
+                  onClick={() => setIsDropdownOpen(!isDropdownOpen)}
+                  style={{ width: '100%', padding: '16px', background: 'rgba(0,0,0,0.3)', border: '1px solid var(--glass-border)', borderRadius: '8px', color: formData.topic ? 'var(--text-main)' : 'gray', display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontSize: '0.95rem' }}
+                >
+                  {formData.topic || "What brings us together? *"}
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ transform: isDropdownOpen ? 'rotate(180deg)' : 'rotate(0deg)', transition: 'transform 0.2s' }}><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </div>
+                
+                {isDropdownOpen && (
+                  <div style={{ position: 'absolute', top: '100%', left: 0, right: 0, marginTop: '8px', background: '#0a0a0f', border: '1px solid var(--glass-border)', borderRadius: '8px', zIndex: 50, overflow: 'hidden', boxShadow: '0 10px 30px rgba(0,0,0,0.9)' }}>
+                    {['Hiring / Recruitment', 'Freelance Project', 'Open Source Collaboration', 'Just saying hi'].map((option, index) => (
+                      <div 
+                        key={option}
+                        onClick={() => {
+                          setFormData({ ...formData, topic: option });
+                          setIsDropdownOpen(false);
+                        }}
+                        style={{ padding: '16px', color: 'var(--text-main)', borderBottom: index === 3 ? 'none' : '1px solid var(--glass-border)', transition: 'background 0.2s' }}
+                        onMouseOver={(e) => e.target.style.background = 'rgba(255,255,255,0.05)'}
+                        onMouseOut={(e) => e.target.style.background = 'transparent'}
+                      >
+                        {option}
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </div>
 
               <textarea 
                 name="challenge"
