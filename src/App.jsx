@@ -5,6 +5,11 @@ import CanvasBackground from './components/CanvasBackground'
 import CustomCursor from './components/CustomCursor'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
+import ShortIntro from './components/ShortIntro'
+import ShortAbout from './components/ShortAbout'
+import ShortSkills from './components/ShortSkills'
+import ShortProjects from './components/ShortProjects'
+import ShortContact from './components/ShortContact'
 import About from './components/About'
 import Skills from './components/Skills'
 import Projects from './components/Projects'
@@ -43,6 +48,11 @@ function App() {
           <Route path="/" element={
             <>
               <Hero />
+              <ShortIntro />
+              <ShortAbout />
+              <ShortSkills />
+              <ShortProjects />
+              <ShortContact />
             </>
           } />
           <Route path="/about" element={<div className="reveal"><About /></div>} />
