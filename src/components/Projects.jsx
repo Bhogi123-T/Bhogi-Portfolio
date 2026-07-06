@@ -21,14 +21,7 @@ const Projects = () => {
       description: "Conversational AI chatbot enabling users to upload PDFs and query them using a custom Retrieval-Augmented Generation (RAG) architecture for highly precise, context-aware answers.",
       links: { github: "#", demo: "#" }
     },
-    {
-      title: "Aquasphere",
-      subtitle: "Water Management Platform",
-      year: "2026",
-      tech: ["Python", "Flask", "HTML/CSS", "JavaScript"],
-      description: "Full-stack web and mobile app for water usage monitoring with real-time alerts and a complex reporting dashboard. Designed for scalable municipal and industrial deployment.",
-      links: { github: "#", demo: "#" }
-    },
+
     {
       title: "AR/VR Experience",
       subtitle: "Beebox Studios",

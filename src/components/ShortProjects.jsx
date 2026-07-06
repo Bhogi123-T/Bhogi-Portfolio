@@ -21,14 +21,7 @@ const ShortProjects = () => {
             </div>
           </TiltCard>
           
-          <TiltCard className="card" style={{ padding: '32px' }}>
-            <h3 style={{ fontSize: '1.5rem', fontWeight: 600, marginBottom: '8px' }}>Aquasphere</h3>
-            <p style={{ color: 'var(--text-muted)', marginBottom: '16px', fontSize: '0.95rem' }}>Full-stack web and mobile app for water usage monitoring with real-time alerts and complex dashboards.</p>
-            <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
-              <span className="badge">Python</span>
-              <span className="badge">Flask</span>
-            </div>
-          </TiltCard>
+
 
         </div>
 
