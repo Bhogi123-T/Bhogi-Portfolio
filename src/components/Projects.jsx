@@ -14,29 +14,76 @@ const Projects = () => {
 
   const featuredProjects = [
     {
+      title: "AQUA",
+      subtitle: "Water Management",
+      year: "2023",
+      tech: ["HTML", "Web Design"],
+      description: "A web application focusing on water management, providing intuitive UI for related services. A multi-tier project for effective tracking and resolution.",
+      links: { github: "https://github.com/Bhogi123-T/AQUA" },
+      image: "/images/projects/aqua.png"
+    },
+    {
       title: "NEXA AI Assistant",
       subtitle: "PDF Chatbot",
       year: "2025",
       tech: ["Flask", "LangChain", "RAG", "FAISS"],
       description: "Conversational AI chatbot enabling users to upload PDFs and query them using a custom Retrieval-Augmented Generation (RAG) architecture for highly precise, context-aware answers.",
-      links: { github: "#", demo: "#" }
+      links: { github: "#", demo: "#" },
+      image: "/images/projects/nexa.png"
     },
-
     {
-      title: "AR/VR Experience",
+      title: "AR/VR Experience (Meditation-VR)",
       subtitle: "Beebox Studios",
       year: "2026",
-      tech: ["AR/VR Frameworks", "3D Spatial Design", "Unity"],
+      tech: ["C#", "Unity", "AR/VR Frameworks"],
       description: "Built highly immersive 3D interactive AR/VR environments during an intensive industry training program at IIT Madras Research Park, Chennai.",
-      links: { demo: "#" }
+      links: { github: "https://github.com/Bhogi123-T/Meditation-VR", demo: "#" },
+      image: "/images/projects/ar_vr.png"
     },
     {
-      title: "AI Sales Forecasting Tool",
-      subtitle: "Predictive Analytics",
+      title: "Ultimate Interview Prep Platform",
+      subtitle: "Interview Preparation",
       year: "2024",
-      tech: ["Python", "TypeScript", "Scikit-learn"],
-      description: "AI-powered application that parses historical sales data to generate future trend predictions, complete with interactive visual chart outputs.",
-      links: { github: "https://github.com/Bhogi123-T/AI-Sales-Forecasting" }
+      tech: ["Python", "Full Stack"],
+      description: "A comprehensive interview preparation platform with curated resources and practice modules to help candidates land their dream jobs.",
+      links: { github: "https://github.com/Bhogi123-T/Ultimate-Interview-prep-platform" },
+      image: "/images/projects/interview.png"
+    },
+    {
+      title: "Openenv Ticket Routing",
+      subtitle: "Automated Support System",
+      year: "2024",
+      tech: ["Python", "Automation"],
+      description: "An automated ticket routing system built with Python to streamline support requests and optimize issue resolution workflows.",
+      links: { github: "https://github.com/Bhogi123-T/Openenv-Ticket-Routing" },
+      image: "/images/projects/ticket_routing.png"
+    },
+    {
+      title: "Smart DSA Practice Tracker",
+      subtitle: "Learning Optimizer",
+      year: "2024",
+      tech: ["HTML", "CSS", "JavaScript"],
+      description: "A web application to track Data Structures and Algorithms practice progress, monitor completion, and optimize the learning journey.",
+      links: { github: "https://github.com/Bhogi123-T/Smart-DSA-practice-Tracker" },
+      image: "/images/projects/dsa_tracker.png"
+    },
+    {
+      title: "MediSync",
+      subtitle: "Healthcare Synchronization",
+      year: "2024",
+      tech: ["HTML", "JavaScript", "Frontend"],
+      description: "A healthcare platform for managing patient records and appointments to ensure seamless synchronization across medical facilities.",
+      links: { github: "https://github.com/Bhogi123-T/MediSync" },
+      image: "/images/projects/medisync.png"
+    },
+    {
+      title: "Local Problem Solving System",
+      subtitle: "Community Platform",
+      year: "2024",
+      tech: ["HTML", "CSS", "JS"],
+      description: "A localized platform for identifying, tracking, and resolving community or organizational problems efficiently.",
+      links: { github: "https://github.com/Bhogi123-T/Local-Problem-Solving-System" },
+      image: "/images/projects/problem_solving.png"
     }
   ];
 
@@ -129,23 +176,21 @@ const Projects = () => {
               </div>
               
               {/* Mockup Content Area */}
-              <div style={{ flex: 1, display: 'flex', alignItems: 'center', justifyContent: 'center', position: 'relative', overflow: 'hidden' }}>
+              <div style={{ flex: 1, display: 'flex', alignItems: 'center', justifyContent: 'center', position: 'relative', overflow: 'hidden', padding: '12px' }}>
                  {/* Abstract UI representation based on active project */}
-                 <div style={{
-                   width: '80%', height: '70%',
-                   background: 'rgba(255,255,255,0.02)',
-                   border: '1px solid rgba(255,255,255,0.05)',
-                   borderRadius: '8px',
-                   display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center',
-                   boxShadow: '0 20px 40px rgba(0,0,0,0.5)'
-                 }}>
-                   <div style={{ fontSize: '1.5rem', fontWeight: 600, background: 'linear-gradient(135deg, var(--accent-1), var(--accent-2))', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
-                     {activeProject.title}
-                   </div>
-                   <div className="font-mono" style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginTop: '8px' }}>
-                     {activeProject.subtitle}
-                   </div>
-                 </div>
+                  <img 
+                    src={activeProject.image} 
+                    alt={`${activeProject.title} Mockup`} 
+                    style={{
+                      width: '100%',
+                      height: '100%',
+                      objectFit: 'cover',
+                      objectPosition: 'top',
+                      borderRadius: '4px',
+                      boxShadow: '0 20px 40px rgba(0,0,0,0.5)',
+                      border: '1px solid rgba(255,255,255,0.1)'
+                    }} 
+                  />
               </div>
             </div>
 

@@ -20,12 +20,12 @@ const About = () => {
             </div>
 
             <div className="card" style={{ padding: '32px' }}>
-              <h3 className="font-serif text-gradient" style={{ fontSize: '1.5rem', marginBottom: '24px' }}>Work Experience</h3>
+              <h3 className="font-serif text-gradient" style={{ fontSize: '1.5rem', marginBottom: '24px' }}>Project-Based Certifications</h3>
               
               <div style={{ borderLeft: '1px solid var(--glass-border)', paddingLeft: '20px', marginLeft: '10px' }}>
                 <div style={{ position: 'relative', marginBottom: '32px' }}>
                   <div style={{ position: 'absolute', left: '-25px', top: '5px', width: '9px', height: '9px', borderRadius: '50%', background: 'var(--accent-2)' }}></div>
-                  <h4 style={{ fontSize: '1.1rem', fontWeight: 600, color: 'var(--text-main)' }}>AR/VR Development Trainee</h4>
+                  <h4 style={{ fontSize: '1.1rem', fontWeight: 600, color: 'var(--text-main)' }}>AR/VR Development Project Certificate</h4>
                   <div className="font-mono" style={{ color: 'var(--accent-1)', fontSize: '0.85rem', marginTop: '4px', marginBottom: '12px' }}>Feb 2026 - Mar 2026 • Beebox Studios, IIT Madras</div>
                   <ul style={{ color: 'var(--text-muted)', fontSize: '0.95rem', paddingLeft: '20px', listStyleType: 'disc', display: 'flex', flexDirection: 'column', gap: '8px' }}>
                     <li>Built immersive 3D interactive AR/VR environments using AR/VR frameworks and 3D spatial design.</li>
@@ -35,8 +35,8 @@ const About = () => {
 
                 <div style={{ position: 'relative' }}>
                   <div style={{ position: 'absolute', left: '-25px', top: '5px', width: '9px', height: '9px', borderRadius: '50%', background: 'var(--text-muted)' }}></div>
-                  <h4 style={{ fontSize: '1.1rem', fontWeight: 600, color: 'var(--text-main)' }}>Java Developer Intern</h4>
-                  <div className="font-mono" style={{ color: 'var(--text-muted)', fontSize: '0.85rem', marginTop: '4px', marginBottom: '12px' }}>Past • Team Internship</div>
+                  <h4 style={{ fontSize: '1.1rem', fontWeight: 600, color: 'var(--text-main)' }}>Java Developer Project Certificate</h4>
+                  <div className="font-mono" style={{ color: 'var(--text-muted)', fontSize: '0.85rem', marginTop: '4px', marginBottom: '12px' }}>Past • Team Project</div>
                   <ul style={{ color: 'var(--text-muted)', fontSize: '0.95rem', paddingLeft: '20px', listStyleType: 'disc', display: 'flex', flexDirection: 'column', gap: '8px' }}>
                     <li>Engineered a multi-module CRM in Java / JDBC covering lead tracking, contacts, and pipeline workflows.</li>
                     <li>Designed and normalized MySQL relational schemas; restructured joins across 5+ entity relations.</li>
